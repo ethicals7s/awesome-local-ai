@@ -126,6 +126,8 @@
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) – Zero-shot TTS from short audio
 - [Piper TTS](https://github.com/rhasspy/piper) – Fast neural TTS
 - [OpenTTS](https://github.com/synesthesiam/opentts) – Multi-speaker TTS
+- [AudioSmith](https://github.com/hehehai/AudioSmith) – Local macOS (Apple Silicon / MLX) app for TTS, voice cloning, audiobooks, dubbing, and transcription
+- [VoxtMini](https://github.com/hehehai/VoxtMini) – Local macOS voice input app for on-device speech-to-text, translation, and rewriting in any app
 - [Kosmos-2](https://github.com/microsoft/unilm/tree/master/kosmos-2) – Grounded image-text model
 - [ImageBind](https://github.com/facebookresearch/ImageBind) – Multimodal embedding across 6 modalities
 - [CLIP](https://github.com/openai/CLIP) – Contrastive language-image pretraining
