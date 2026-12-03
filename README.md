@@ -48,7 +48,7 @@
 - [Taskyon](https://github.com/Xyntopia/taskyon) – Vue3-based local-first chat UI
 - [QA-Pilot](https://github.com/reid41/QA-Pilot) – Interactive repo/file chat
 - [Shell-Pilot](https://github.com/reid41/shell-pilot) – LLM-powered shell scripting
-- [Knovum](https://github.com/madebyzan/knovum) – Local-first desktop AI workspace on an infinite 2D canvas (Tauri 2, Vue 3, SQLite, LanceDB, Ollama)
+- [Knovum](https://github.com/madebyzan/knovum) – Local-first research workspace with cited answers over your own PDFs, notes and recordings
 
 ## Agent Frameworks (fully local) (25)
 - [CrewAI](https://crewai.com) – Multi-agent orchestration framework
