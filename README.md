@@ -48,6 +48,7 @@
 - [Taskyon](https://github.com/Xyntopia/taskyon) – Vue3-based local-first chat UI
 - [QA-Pilot](https://github.com/reid41/QA-Pilot) – Interactive repo/file chat
 - [Shell-Pilot](https://github.com/reid41/shell-pilot) – LLM-powered shell scripting
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Agent Frameworks (fully local) (25)
 - [CrewAI](https://crewai.com) – Multi-agent orchestration framework
