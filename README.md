@@ -4,7 +4,7 @@
 [![Star History](https://api.star-history.com/svg?repos=ethicals7s/awesome-local-ai&type=Date)](https://star-history.com/#ethicals7s/awesome-local-ai&Date)
 
 > Curated list of the best **open-source** tools to run, fine-tune, and build with LLMs **100% locally** in 2025–2026  
-> No cloud · No API keys · No censorship — **152 tools with descriptions and growing**
+> No cloud · No API keys · No censorship — **133 tools with descriptions and growing**
 
 **Star this repo to keep the ultimate local-AI toolbox at hand → updated weekly**
 
@@ -130,11 +130,12 @@
 - [ImageBind](https://github.com/facebookresearch/ImageBind) – Multimodal embedding across 6 modalities
 - [CLIP](https://github.com/openai/CLIP) – Contrastive language-image pretraining
 
-## Inference Engines & Backends (22)
+## Inference Engines & Backends (23)
 - [vLLM](https://github.com/vllm-project/vllm) – High-throughput serving with PagedAttention
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) – NVIDIA-optimized low-latency inference
 - [ExLlamaV2](https://github.com/turboderp/exllamav2) – Blazing-fast quantized inference
 - [SGLang](https://github.com/sgl-project/sglang) – Structured generation language
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) – Accepted-prefix state replay for DFlash2 on supported NVIDIA GPUs
 - [MLX](https://github.com/ml-explore/mlx) – Apple Silicon-native framework
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) – Universal deployment engine
 - [llama.cpp](https://github.com/ggerganov/llama.cpp) – Lightweight C++ inference
